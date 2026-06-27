@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameHub | Play. Connect. Win.</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="nav-logo">
+    <img src="images/discord-logo.png" class="nav-icon">
+    GameHub
+</div>
+
+<div class="menu-toggle" id="menu-toggle">
+    ☰
+</div>
+
+    <ul id="nav-menu">
+
+        <a href="#home" id="nav-home">Главная</a>
+
+        <a href="#games" id="nav-games">Игры</a>
+
+        <a href="#features" id="nav-about">О сервере</a>
+
+    </ul>
+
+<div class="lang-switch">
+
+    <button id="ru-btn" class="lang-btn active">
+         RU
+    </button>
+
+    <button id="en-btn" class="lang-btn">
+         EN
+    </button>
+
+</div>    
+
+</nav>
+
+<header class="hero" id="home">
+
+    <div class="floating left">
+    <img src="images/games/dota2.webp" class="float-game">
+    <img src="images/games/minecraft.webp" class="float-game">
+    <img src="images/games/rust.png" class="float-game">
+</div>
+
+<div class="floating right">
+    <img src="images/games/cs2.png" class="float-game">
+    <img src="images/games/fortnite.jpg" class="float-game">
+    <img src="images/games/roblox.jpg" class="float-game">
+</div>
+
+    <div class="hero-content">
+
+        <img src="images/logo.png" class="logo">
+
+        <h1>GameHub</h1>
+
+        <p id="hero-text">Играй. Общайся. Побеждай.</p>
+
+        <p class="en">Play. Connect. Win.</p>
+
+        <a href="https://discord.gg/8nqwwtD4B"
+        class="btn"
+        id="join-btn"
+        target="_blank">
+        Присоединиться в Discord
+        </a>
+
+    </div>
+
+</header>
+
+<section class="games" id="games">
+
+<h2 id="games-title">Наши игры</h2>
+
+<div class="games-grid">
+
+<div class="game-card" style="background-image:url('images/games/dota2.webp')">
+<div class="overlay"><h3>Dota 2</h3></div>
+</div>
+
+<div class="game-card" style="background-image:url('images/games/minecraft.webp')">
+<div class="overlay"><h3>Minecraft</h3></div>
+</div>
+
+<div class="game-card" style="background-image:url('images/games/fortnite.jpg')">
+<div class="overlay"><h3>Fortnite</h3></div>
+</div>
+
+<div class="game-card" style="background-image:url('images/games/roblox.jpg')">
+<div class="overlay"><h3>Roblox</h3></div>
+</div>
+
+<div class="game-card" style="background-image:url('images/games/rust.png')">
+<div class="overlay"><h3>Rust</h3></div>
+</div>
+
+<div class="game-card" style="background-image:url('images/games/cs2.png')">
+<div class="overlay"><h3>CS2</h3></div>
+</div>
+
+</div>
+
+</section>
+
+<section class="features" id="features">
+
+<h2 id="features-title">Почему GameHub?</h2>
+
+<div class="features-grid">
+
+<div class="feature-card">
+<h3 id="voice-title">🎙 Голосовые каналы</h3>
+
+<p id="voice-text">
+Общайся с друзьями каждый день.
+</p>
+</div>
+
+<div class="feature-card">
+<h3 id="games-card-title">🎮 Любимые игры</h3>
+
+<p id="games-card-text">
+Dota 2, Minecraft, CS2, Fortnite, Roblox и Rust.
+</p>
+
+</div>
+
+<div class="feature-card">
+<h3 id="lang-title">🌍 RU / EN</h3>
+
+<p id="lang-text">
+Русское и английское сообщество.
+</p>
+
+</div>
+
+<div class="feature-card">
+<h3 id="friends-title">💜 Дружелюбная атмосфера</h3>
+
+<p id="friends-text">
+Найди новых друзей и тиммейтов.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+    <h2 id="stats-title">GameHub в цифрах</h2>
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <h3>6+</h3>
+            <p id="stat1">Популярных игр</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>24/7</h3>
+            <p id="stat2">Общение</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>RU + EN</h3>
+           <p id="stat3">Два языка</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>∞</h3>
+           <p id="stat4">Веселья</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="discord-widget">
+
+    <h2 id="discord-title">💜 Наш Discord</h2>
+
+    <iframe
+        src="https://discord.com/widget?id=1475215261219946650&theme=dark"
+        width="350"
+        height="500"
+        allowtransparency="true"
+        frameborder="0">
+    </iframe>
+
+</section>
+
+<footer class="footer">
+
+    <img src="images/logo.png" class="footer-logo">
+
+    <h3>GameHub</h3>
+
+    <p id="footer-text">
+    Играй. Общайся. Побеждай.
+    </p>
+
+    <a href="https://discord.gg/8nqwwtD4B" target="_blank">
+        Discord
+    </a>
+
+    <span>© 2025 GameHub. Все права защищены.</span>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+<div class="stars"></div>
+<div class="stars2"></div>
+<div class="stars3"></div>
+
+<nav class="navbar">
+
+</html>
